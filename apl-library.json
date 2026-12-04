@@ -1,0 +1,20 @@
+{
+  "name": "julius",
+  "package": "julius",
+  "version": "1.0.0",
+  "title": "مكتبة julius — مكتبة julius للغة APL للغة APL",
+  "description": "مكتبة julius للغة APL. كلمات عربية للغة APL تلف حزمة julius.",
+  "entry": "julius_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "julius"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "julius"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-julius"
+}
